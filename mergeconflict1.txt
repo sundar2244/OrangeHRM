@@ -1,0 +1,4 @@
+OrangeHRM Login Automation
+Test Case: adminLogin
+Username: Admin
+Password: admin123
