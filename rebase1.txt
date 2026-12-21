@@ -1,8 +1,12 @@
 test
 login:
 user:admin
+<<<<<<< HEAD
 password:abc123456
 test
 login:
 user:admin
 password:abc123456
+=======
+password:abc12345
+>>>>>>> rebasefeature
